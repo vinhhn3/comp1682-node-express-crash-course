@@ -10,7 +10,7 @@
     "start": "node server.js",
     "db": "node scripts/db.mjs",
     "seed": "node scripts/seed.js",
-    "concept": "node scripts/concept.mjs",
+    "concept": "node scripts/concept-server.mjs",
     "step": "node scripts/step.mjs",
     "test": "node --test",
     "smoke": "node scripts/smoke.mjs"
